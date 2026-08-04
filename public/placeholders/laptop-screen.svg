@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A2744"/>
+      <stop offset="40%" stop-color="#C45C3A"/>
+      <stop offset="70%" stop-color="#E8A05A"/>
+      <stop offset="100%" stop-color="#2A1A10"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sunset)"/>
+  <circle cx="600" cy="280" r="70" fill="#F5C542" opacity="0.9"/>
+  <ellipse cx="600" cy="420" rx="200" ry="30" fill="#F5C542" opacity="0.25"/>
+  <rect x="40" y="40" width="1120" height="48" rx="4" fill="#0A1931" opacity="0.85"/>
+  <text x="80" y="70" fill="#C91860" font-family="system-ui,sans-serif" font-size="16" font-weight="700">PROXIMITY</text>
+  <rect x="80" y="520" width="200" height="140" rx="6" fill="#0A1931" opacity="0.55"/>
+  <rect x="300" y="520" width="200" height="140" rx="6" fill="#0A1931" opacity="0.55"/>
+  <rect x="520" y="520" width="200" height="140" rx="6" fill="#0A1931" opacity="0.55"/>
+  <rect x="740" y="520" width="200" height="140" rx="6" fill="#0A1931" opacity="0.55"/>
+  <text x="600" y="720" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="18" opacity="0.7">Laptop screen placeholder</text>
+</svg>

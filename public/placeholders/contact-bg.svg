@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1200" viewBox="0 0 2000 1200" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#7EB8D4"/>
+      <stop offset="50%" stop-color="#A8C5B8"/>
+      <stop offset="100%" stop-color="#4A7A6A"/>
+    </linearGradient>
+  </defs>
+  <rect width="2000" height="1200" fill="url(#sky)"/>
+  <path d="M0 500 L200 380 L400 480 L650 300 L900 450 L1200 280 L1500 420 L1750 320 L2000 400 L2000 700 L0 700 Z" fill="#3D6B5A"/>
+  <path d="M0 620 L300 560 L600 640 L1000 540 L1400 620 L1800 560 L2000 600 L2000 750 L0 750 Z" fill="#2F5548"/>
+  <rect y="700" width="2000" height="500" fill="#8B6914"/>
+  <rect x="200" y="720" width="1600" height="24" fill="#6B5210"/>
+  <rect x="200" y="780" width="1600" height="24" fill="#6B5210"/>
+  <rect x="200" y="840" width="1600" height="24" fill="#6B5210"/>
+  <ellipse cx="1400" cy="620" rx="90" ry="40" fill="#D4C4A8"/>
+  <path d="M1340 620 L1340 520 Q1400 480 1460 520 L1460 620 Z" fill="#C4A882"/>
+  <ellipse cx="1600" cy="640" rx="90" ry="40" fill="#D4C4A8"/>
+  <path d="M1540 640 L1540 540 Q1600 500 1660 540 L1660 640 Z" fill="#C4A882"/>
+  <circle cx="780" cy="780" r="28" fill="#3A2A20"/>
+  <circle cx="920" cy="780" r="28" fill="#3A2A20"/>
+  <rect x="760" y="740" width="50" height="50" rx="8" fill="#5A3A2A"/>
+  <rect x="900" y="740" width="50" height="50" rx="8" fill="#6B4A3A"/>
+  <text x="1000" y="1100" text-anchor="middle" fill="#FFF8E7" font-family="system-ui,sans-serif" font-size="28" opacity="0.8">Contact placeholder  replace with pier photo</text>
+</svg>
