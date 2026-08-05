@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Logo } from "./Header";
 
 function EnvelopeIcon() {
@@ -51,12 +52,15 @@ function WhatsAppIcon() {
 export function Contact() {
   return (
     <section id="contact" className="relative min-h-[640px] overflow-hidden">
-      <div
-        className="absolute inset-0 bg-[#4A7A6A] bg-cover bg-[center_40%]"
-        style={{ backgroundImage: "url('/placeholders/contact-bg.svg')" }}
-        role="img"
-        aria-label="Couple walking along a pier toward overwater bungalows"
-      />
+      <div className="absolute inset-0">
+        <Image
+          src="/images/tourist_camera.jpg"
+          alt="Couple walking along a pier toward overwater bungalows"
+          fill
+          className="object-cover object-[center_40%]"
+          sizes="100vw"
+        />
+      </div>
       <div className="absolute inset-0 bg-black/20" />
 
       <div className="relative mx-auto max-w-[1200px] px-4 py-16 sm:px-8 lg:px-10 lg:py-24">
